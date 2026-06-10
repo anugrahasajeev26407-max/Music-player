@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Melodiq – Music Player</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style2.css"/>
+</head>
+<body>
+
+<div class="app">
+  <!-- LEFT: Player -->
+  <div class="player-panel">
+    <div class="player-header">
+      <div class="logo">🎵 Melodiq</div>
+      <div class="header-actions">
+        <div class="icon-btn" title="Settings">⚙️</div>
+        <div class="icon-btn" title="Equalizer">📊</div>
+      </div>
+    </div>
+
+    <div class="album-art-wrap">
+      <div class="album-art" id="albumArt">🎧</div>
+      <div class="disc-ring"></div>
+      <div class="eq-badge paused" id="eqBadge">
+        <div class="eq-bars">
+          <div class="eq-bar"></div>
+          <div class="eq-bar"></div>
+          <div class="eq-bar"></div>
+          <div class="eq-bar"></div>
+        </div>
+        LIVE
+      </div>
+    </div>
+
+    <div class="track-info">
+      <div class="track-title" id="trackTitle">Select a song</div>
+      <div class="track-artist" id="trackArtist">– –</div>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-bar-track" id="progressTrack">
+        <div class="progress-fill" id="progressFill" style="width:0%"></div>
+      </div>
+      <div class="time-labels">
+        <span id="currentTime">0:00</span>
+        <span id="totalTime">0:00</span>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="ctrl-btn" id="shuffleBtn" title="Shuffle">🔀</button>
+      <button class="ctrl-btn" id="prevBtn" title="Previous">⏮</button>
+      <button class="play-btn" id="playBtn">▶</button>
+      <button class="ctrl-btn" id="nextBtn" title="Next">⏭</button>
+      <button class="ctrl-btn" id="repeatBtn" title="Repeat">🔁</button>
+    </div>
+
+    <div class="volume-row">
+      <span>🔈</span>
+      <input type="range" class="vol" id="volumeSlider" min="0" max="100" value="75">
+      <span>🔊</span>
+    </div>
+  </div>
+
+  <!-- RIGHT: Playlist -->
+  <div class="playlist-panel">
+    <div class="panel-title">Playlist</div>
+
+    <div class="genre-tags">
+      <div class="tag active" data-genre="all">All</div>
+      <div class="tag" data-genre="synth">Synth</div>
+      <div class="tag" data-genre="jazz">Jazz</div>
+      <div class="tag" data-genre="pop">Pop</div>
+      <div class="tag" data-genre="lofi">Lo-Fi</div>
+    </div>
+
+    <div class="search-bar">
+      <span>🔍</span>
+      <input type="text" id="searchInput" placeholder="Search songs, artists..."/>
+    </div>
+
+    <div class="playlist" id="playlist"></div>
+  </div>
+</div>
+
+<!-- Hidden audio element -->
+<audio id="audioPlayer"></audio>
+
+<script src="script2.js"></script>
+</body>
+</html>
