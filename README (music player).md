@@ -6,14 +6,6 @@ A responsive Music Player Interface built with vanilla HTML, CSS and JavaScript 
 
 ---
 
-## 🌐 Live Demo
-
-[Click here to view the live project](https://yourusername.github.io/music-player/)
-
-> Replace `yourusername` with your actual GitHub username after deploying.
-
----
-
 ## 📸 Features
 
 - ▶️ **Play / Pause / Next / Previous** controls
@@ -48,10 +40,10 @@ No frameworks. No libraries. No build tools — pure vanilla web technologies.
 
 ```
 music-player/
-├── index.html    # Main HTML structure
-├── style.css     # All styling and animations
-├── script.js     # Song data, audio logic, controls
-├── README.md     # Project documentation
+├── index2.html    # Main HTML structure
+├── style2.css     # All styling and animations
+├── script2.js     # Song data, audio logic, controls
+├── README(music player).md     # Project documentation
 └── *.mp3         # Your audio files (place in same folder)
 ```
 
@@ -99,16 +91,6 @@ const songs = [
 
 ---
 
-## 🎓 Internship Details
-
-| Field | Details |
-|---|---|
-| Intern ID | CITS1125 |
-| Domain | Frontend Web Development |
-| Project No. | 1 of 4 |
-| Project Title | Music Player Interface |
-
----
 
 ## 📌 How It Works
 
